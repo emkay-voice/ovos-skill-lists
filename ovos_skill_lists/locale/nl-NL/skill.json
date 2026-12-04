@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lijsten",
+  "description": "De boodschappenlijst en elke andere lijst met je stem: erop zetten, horen wat erop staat, er weer af halen. Die van jou op al je apparaten, of de gedeelde van het gezin.",
+  "examples": [
+    "Zet melk en brood op de boodschappenlijst",
+    "Wat staat er op de boodschappenlijst?",
+    "Haal melk van de lijst",
+    "Welke lijsten heb ik?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

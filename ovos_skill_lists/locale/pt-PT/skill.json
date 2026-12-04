@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Listas",
+  "description": "A lista de compras e qualquer outra lista por voz: acrescentar, ouvir o que lá está, tirar. As tuas em todos os teus dispositivos, ou a partilhada da família.",
+  "examples": [
+    "Põe leite e pão na lista de compras",
+    "O que está na lista de compras?",
+    "Tira o leite da lista",
+    "Que listas tenho?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

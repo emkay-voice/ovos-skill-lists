@@ -1,0 +1,12 @@
+take {item} off {list}
+take {item} off the list
+take {item} off the shopping list
+remove {item} from {list}
+remove {item} from the shopping list
+delete {item} from {list}
+cross {item} off {list}
+cross {item} off the list
+{item} is bought
+we bought {item}
+i bought {item}
+we have got {item}

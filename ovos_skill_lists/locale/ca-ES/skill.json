@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Llistes",
+  "description": "La llista de la compra i qualsevol altra llista amb la veu: apuntar, sentir què hi ha, treure. Les teves a tots els teus dispositius, o la compartida de la família.",
+  "examples": [
+    "Posa llet i pa a la llista de la compra",
+    "Què hi ha a la llista de la compra?",
+    "Treu la llet de la llista",
+    "Quines llistes tinc?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

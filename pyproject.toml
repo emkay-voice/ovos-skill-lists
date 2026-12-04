@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-lists"
+version = "0.1.0a1"
+description = "The shopping list and any other list by voice: put things on, hear what's on it, take things off - yours on all your devices, or the family's shared one"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "lists", "shopping-list", "todo", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Home Automation",
+]
+# the lists themselves: ovos-PHAL-plugin-calendar, here or lent by the house
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest", "ovos-bus-client"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-lists"
+Issues = "https://github.com/emkay-voice/ovos-skill-lists/issues"
+Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
+Emkay = "https://github.com/emkay-voice/emkay"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-lists.emkay-voice" = "ovos_skill_lists:ListsSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_lists"]
+
+[tool.setuptools.package-data]
+ovos_skill_lists = ["locale/**/*"]
+
+[tool.pytest.ini_options]
+addopts = "--import-mode=importlib"
+testpaths = ["tests"]

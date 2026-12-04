@@ -1,0 +1,5 @@
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "coloca leite na lista de compras", "lang": "pt-BR", "intent_label": "add.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "o que tem na lista de compras", "lang": "pt-BR", "intent_label": "read.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "tira leite da lista de compras", "lang": "pt-BR", "intent_label": "remove.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "esvazia a lista de compras", "lang": "pt-BR", "intent_label": "clear.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "que listas eu tenho", "lang": "pt-BR", "intent_label": "lists.intent"}

@@ -1,0 +1,5 @@
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "mets du lait sur la liste de courses", "lang": "fr-FR", "intent_label": "add.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "qu'est-ce qu'il y a sur la liste de courses", "lang": "fr-FR", "intent_label": "read.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "enlève le lait de la liste de courses", "lang": "fr-FR", "intent_label": "remove.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "vide la liste de courses", "lang": "fr-FR", "intent_label": "clear.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "quelles listes j'ai", "lang": "fr-FR", "intent_label": "lists.intent"}

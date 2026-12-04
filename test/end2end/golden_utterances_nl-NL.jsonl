@@ -1,0 +1,5 @@
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "zet melk op de boodschappenlijst", "lang": "nl-NL", "intent_label": "add.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "wat staat er op de boodschappenlijst", "lang": "nl-NL", "intent_label": "read.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "haal melk van de boodschappenlijst", "lang": "nl-NL", "intent_label": "remove.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "maak de boodschappenlijst leeg", "lang": "nl-NL", "intent_label": "clear.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "welke lijsten heb ik", "lang": "nl-NL", "intent_label": "lists.intent"}

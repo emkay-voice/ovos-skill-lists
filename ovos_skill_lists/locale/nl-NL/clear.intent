@@ -1,0 +1,11 @@
+maak {list} leeg
+maak de lijst leeg
+maak de boodschappenlijst leeg
+wis {list}
+wis de boodschappenlijst
+verwijder alles van {list}
+haal alles van {list}
+begin {list} opnieuw
+reset {list}
+verwijder alles van de boodschappenlijst
+haal alles van de lijst

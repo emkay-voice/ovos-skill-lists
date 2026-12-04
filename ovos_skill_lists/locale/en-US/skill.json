@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lists",
+  "description": "The shopping list and any other list by voice: put things on, hear what's on it, take things off. Yours on all your devices, or the family's shared one.",
+  "examples": [
+    "Put milk and bread on the shopping list",
+    "What's on the shopping list?",
+    "Take milk off the list",
+    "What lists do I have?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

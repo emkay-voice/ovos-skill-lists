@@ -1,0 +1,12 @@
+tag {item} af {list}
+tag {item} af listen
+tag {item} af indkøbslisten
+fjern {item} fra {list}
+fjern {item} fra indkøbslisten
+slet {item} fra {list}
+stryg {item} fra {list}
+stryg {item} af listen
+{item} er købt
+vi har købt {item}
+jeg har købt {item}
+vi har fået {item}

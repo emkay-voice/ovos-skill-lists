@@ -1,0 +1,5 @@
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "setz milch auf die einkaufsliste", "lang": "de-DE", "intent_label": "add.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "was steht auf der einkaufsliste", "lang": "de-DE", "intent_label": "read.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "nimm milch von der einkaufsliste", "lang": "de-DE", "intent_label": "remove.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "leere die einkaufsliste", "lang": "de-DE", "intent_label": "clear.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "welche listen habe ich", "lang": "de-DE", "intent_label": "lists.intent"}

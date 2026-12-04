@@ -1,0 +1,5 @@
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "jarri esnea erosketa zerrendan", "lang": "eu-ES", "intent_label": "add.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "zer dago erosketa zerrendan", "lang": "eu-ES", "intent_label": "read.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "kendu esnea erosketa zerrendatik", "lang": "eu-ES", "intent_label": "remove.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "hustu erosketa zerrenda", "lang": "eu-ES", "intent_label": "clear.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "zer zerrenda ditut", "lang": "eu-ES", "intent_label": "lists.intent"}

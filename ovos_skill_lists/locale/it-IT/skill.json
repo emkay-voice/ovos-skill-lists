@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Liste",
+  "description": "La lista della spesa e ogni altra lista a voce: aggiungere, sentire cosa c'è, togliere. Le tue su tutti i tuoi dispositivi, o quella condivisa della famiglia.",
+  "examples": [
+    "Metti latte e pane nella lista della spesa",
+    "Cosa c'è nella lista della spesa?",
+    "Togli il latte dalla lista",
+    "Che liste ho?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

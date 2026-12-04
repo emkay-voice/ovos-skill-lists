@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Zerrendak",
+  "description": "Erosketa zerrenda eta beste edozein zerrenda ahotsez: gehitu, entzun zer dagoen, kendu. Zureak zure gailu guztietan, edo familiaren zerrenda partekatua.",
+  "examples": [
+    "Jarri esnea eta ogia erosketa zerrendan",
+    "Zer dago erosketa zerrendan?",
+    "Kendu esnea zerrendatik",
+    "Zer zerrenda ditut?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

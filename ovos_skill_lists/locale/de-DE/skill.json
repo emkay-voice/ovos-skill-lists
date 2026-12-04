@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Listen",
+  "description": "Die Einkaufsliste und jede andere Liste per Stimme: draufschreiben, hören was draufsteht, wieder streichen. Deine auf all deinen Geräten, oder die gemeinsame der Familie.",
+  "examples": [
+    "Setz Milch und Brot auf die Einkaufsliste",
+    "Was steht auf der Einkaufsliste?",
+    "Nimm Milch von der Liste",
+    "Welche Listen habe ich?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

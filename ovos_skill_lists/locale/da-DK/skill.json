@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lister",
+  "description": "Indkøbslisten og alle andre lister med stemmen: skriv på, hør hvad der står, tag af igen. Dine egne på alle dine enheder, eller familiens fælles.",
+  "examples": [
+    "Sæt mælk og rugbrød på indkøbslisten",
+    "Hvad står der på indkøbslisten?",
+    "Tag mælk af listen",
+    "Hvilke lister har jeg?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}

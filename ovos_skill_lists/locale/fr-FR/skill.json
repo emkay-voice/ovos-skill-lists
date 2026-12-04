@@ -1,0 +1,22 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Listes",
+  "description": "La liste de courses et toutes les autres à la voix : ajouter, entendre ce qu'il y a, rayer. Les tiennes sur tous tes appareils, ou celle de la famille.",
+  "examples": [
+    "Mets du lait et du pain sur la liste de courses",
+    "Qu'est-ce qu'il y a sur la liste de courses ?",
+    "Enlève le lait de la liste",
+    "Quelles listes j'ai ?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ]
+}
