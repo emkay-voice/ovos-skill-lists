@@ -32,6 +32,7 @@ Homepage = "https://github.com/emkay-voice/ovos-skill-lists"
 Issues = "https://github.com/emkay-voice/ovos-skill-lists/issues"
 Contract = "https://github.com/emkay-voice/ovos-PHAL-plugin-calendar/blob/main/SPEC.md"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.png"
 
 [project.entry-points."opm.skill"]
 "ovos-skill-lists.emkay-voice" = "ovos_skill_lists:ListsSkill"

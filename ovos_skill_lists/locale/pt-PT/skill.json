@@ -18,5 +18,6 @@
     "shopping-list",
     "productivity",
     "emkay"
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.png"
 }

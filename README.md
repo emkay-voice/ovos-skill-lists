@@ -1,4 +1,4 @@
-# Lists
+# <img src='icon.png' card_color='#7CB342' width='50' height='50' style='vertical-align:bottom'/> Lists
 
 The shopping list and any other list by voice, for OpenVoiceOS.
 
