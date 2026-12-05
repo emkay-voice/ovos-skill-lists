@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Lister",
+  "description": "Handlelisten og alle andre lister med stemmen: skriv på, hør hva som står, ta av igjen. Dine egne på alle enhetene dine, eller familiens felles.",
+  "examples": [
+    "Sett melk og brød på handlelisten",
+    "Hva står det på handlelisten?",
+    "Ta melk av listen",
+    "Hvilke lister har jeg?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.png"
+}

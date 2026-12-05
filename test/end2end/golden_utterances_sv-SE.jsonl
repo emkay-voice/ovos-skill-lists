@@ -1,0 +1,5 @@
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "sätt mjölk på inköpslistan", "lang": "sv-SE", "intent_label": "add.intent", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "vad står det på inköpslistan", "lang": "sv-SE", "intent_label": "read.intent", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "ta bort mjölk från inköpslistan", "lang": "sv-SE", "intent_label": "remove.intent", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "töm inköpslistan", "lang": "sv-SE", "intent_label": "clear.intent", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "vilka listor har jag", "lang": "sv-SE", "intent_label": "lists.intent", "machine_generated": true, "needs_manual": true}

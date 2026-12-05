@@ -1,0 +1,12 @@
+ta {item} av {list}
+ta {item} av listen
+ta {item} av handlelisten
+fjern {item} fra {list}
+fjern {item} fra handlelisten
+slett {item} fra {list}
+stryk {item} fra {list}
+stryk {item} av listen
+{item} er kjøpt
+vi har kjøpt {item}
+jeg har kjøpt {item}
+vi har fått {item}
