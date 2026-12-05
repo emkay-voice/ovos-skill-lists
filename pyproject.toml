@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-lists"
-version = "0.1.0a1"
+version = "0.1.0"
 description = "The shopping list and any other list by voice: put things on, hear what's on it, take things off - yours on all your devices, or the family's shared one"
 readme = "README.md"
 license = {text = "Apache-2.0"}
