@@ -1,0 +1,23 @@
+{
+  "skill_id": "ovos-skill-lists.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-lists",
+  "package_name": "ovos-skill-lists",
+  "pip_spec": "ovos-skill-lists",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Listor",
+  "description": "Inköpslistan och alla andra listor med rösten: skriv upp, hör vad som står, stryk igen. Dina egna på alla dina enheter, eller familjens gemensamma.",
+  "examples": [
+    "Sätt mjölk och bröd på inköpslistan",
+    "Vad står det på inköpslistan?",
+    "Ta bort mjölk från listan",
+    "Vilka listor har jag?"
+  ],
+  "tags": [
+    "lists",
+    "shopping-list",
+    "productivity",
+    "emkay"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-lists/main/icon.png"
+}
