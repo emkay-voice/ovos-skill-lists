@@ -1,11 +1,11 @@
-clear {list}
+clear the {list} list
 clear the list
 clear the shopping list
-empty {list}
+empty the {list} list
 empty the shopping list
-delete everything on {list}
-remove everything from {list}
-start {list} over
-wipe {list}
+delete everything on the {list} list
+remove everything from the {list} list
+start the {list} list over
+wipe the {list} list
 delete everything on the shopping list
 remove everything from the list

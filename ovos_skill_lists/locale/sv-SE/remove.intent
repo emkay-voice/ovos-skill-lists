@@ -1,10 +1,10 @@
-ta bort {item} från {list}
+ta bort {item} från listan {list}
 ta bort {item} från listan
 ta bort {item} från inköpslistan
-stryk {item} från {list}
+stryk {item} från listan {list}
 stryk {item} från inköpslistan
-radera {item} från {list}
-bocka av {item} på {list}
+radera {item} från listan {list}
+bocka av {item} på listan {list}
 bocka av {item} på listan
 {item} är köpt
 vi har köpt {item}

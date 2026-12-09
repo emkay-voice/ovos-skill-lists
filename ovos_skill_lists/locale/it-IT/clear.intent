@@ -1,11 +1,11 @@
-svuota {list}
+svuota la lista {list}
 svuota la lista
 svuota la lista della spesa
-cancella {list}
+cancella la lista {list}
 cancella la lista della spesa
-cancella tutto da {list}
-togli tutto da {list}
-ricomincia {list}
-azzera {list}
+cancella tutto dalla lista {list}
+togli tutto dalla lista {list}
+ricomincia la lista {list}
+azzera la lista {list}
 cancella tutto dalla lista della spesa
 togli tutto dalla lista

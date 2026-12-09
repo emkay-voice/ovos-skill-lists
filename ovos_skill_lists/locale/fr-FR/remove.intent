@@ -1,10 +1,10 @@
-enlève {item} de {list}
+enlève {item} de la liste {list}
 enlève {item} de la liste
 enlève {item} de la liste de courses
-retire {item} de {list}
+retire {item} de la liste {list}
 retire {item} de la liste de courses
-supprime {item} de {list}
-raye {item} de {list}
+supprime {item} de la liste {list}
+raye {item} de la liste {list}
 raye {item} de la liste
 {item} est acheté
 on a acheté {item}

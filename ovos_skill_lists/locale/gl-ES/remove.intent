@@ -1,10 +1,10 @@
-quita {item} de {list}
+quita {item} da lista {list}
 quita {item} da lista
 quita {item} da lista da compra
-elimina {item} de {list}
+elimina {item} da lista {list}
 elimina {item} da lista da compra
-borra {item} de {list}
-risca {item} de {list}
+borra {item} da lista {list}
+risca {item} da lista {list}
 risca {item} da lista
 {item} xa está mercado
 mercamos {item}

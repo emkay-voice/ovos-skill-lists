@@ -1,10 +1,10 @@
-togli {item} da {list}
+togli {item} dalla lista {list}
 togli {item} dalla lista
 togli {item} dalla lista della spesa
-rimuovi {item} da {list}
+rimuovi {item} dalla lista {list}
 rimuovi {item} dalla lista della spesa
-cancella {item} da {list}
-depenna {item} da {list}
+cancella {item} dalla lista {list}
+depenna {item} dalla lista {list}
 depenna {item} dalla lista
 {item} è comprato
 abbiamo comprato {item}

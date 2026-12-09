@@ -1,11 +1,11 @@
-leere {list}
+leere die liste {list}
 leere die liste
 leere die einkaufsliste
-lösche {list}
+lösche die liste {list}
 lösche die einkaufsliste
-lösche alles auf {list}
-entferne alles von {list}
-fang {list} neu an
-setz {list} zurück
+lösche alles auf die liste {list}
+entferne alles von der liste {list}
+fang die liste {list} neu an
+setz die liste {list} zurück
 lösche alles auf der einkaufsliste
 entferne alles von der liste

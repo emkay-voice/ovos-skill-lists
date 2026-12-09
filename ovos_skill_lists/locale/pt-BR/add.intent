@@ -1,13 +1,12 @@
-coloca {item} na {list}
+coloca {item} na lista {list}
 coloca {item} na lista
-anota {item} na {list}
+anota {item} na lista {list}
 anota {item} na lista
-adiciona {item} à {list}
+adiciona {item} à lista {list}
 adiciona {item} na lista
 coloca {item} na lista de compras
 adiciona {item} na lista de compras
 a gente precisa de {item}
 acabou o {item}
 lembra de comprar {item}
-{item} na {list}
 {item} na lista de compras por favor

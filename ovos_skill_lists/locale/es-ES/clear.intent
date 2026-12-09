@@ -1,11 +1,11 @@
-vacía {list}
+vacía la lista {list}
 vacía la lista
 vacía la lista de la compra
-borra {list}
+borra la lista {list}
 borra la lista de la compra
-borra todo de {list}
-quita todo de {list}
-empieza {list} de nuevo
-reinicia {list}
+borra todo de la lista {list}
+quita todo de la lista {list}
+empieza la lista {list} de nuevo
+reinicia la lista {list}
 borra todo de la lista de la compra
 quita todo de la lista

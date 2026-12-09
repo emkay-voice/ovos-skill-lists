@@ -1,10 +1,10 @@
-take {item} off {list}
+take {item} off the {list} list
 take {item} off the list
 take {item} off the shopping list
-remove {item} from {list}
+remove {item} from the {list} list
 remove {item} from the shopping list
-delete {item} from {list}
-cross {item} off {list}
+delete {item} from the {list} list
+cross {item} off the {list} list
 cross {item} off the list
 {item} is bought
 we bought {item}

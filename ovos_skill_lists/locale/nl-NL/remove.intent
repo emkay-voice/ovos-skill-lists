@@ -1,10 +1,10 @@
-haal {item} van {list}
+haal {item} van de lijst {list}
 haal {item} van de lijst
 haal {item} van de boodschappenlijst
-verwijder {item} van {list}
+verwijder {item} van de lijst {list}
 verwijder {item} van de boodschappenlijst
-wis {item} van {list}
-streep {item} door op {list}
+wis {item} van de lijst {list}
+streep {item} door op de lijst {list}
 streep {item} door
 {item} is gekocht
 we hebben {item} gekocht

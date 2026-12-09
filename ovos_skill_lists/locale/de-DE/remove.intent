@@ -1,10 +1,10 @@
-nimm {item} von {list}
+nimm {item} von der liste {list}
 nimm {item} von der liste
 nimm {item} von der einkaufsliste
-entferne {item} von {list}
+entferne {item} von der liste {list}
 entferne {item} von der einkaufsliste
-lösche {item} von {list}
-streich {item} von {list}
+lösche {item} von der liste {list}
+streich {item} von der liste {list}
 streich {item} von der liste
 {item} ist gekauft
 wir haben {item} gekauft

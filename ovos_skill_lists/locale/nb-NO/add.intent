@@ -1,13 +1,12 @@
-sett {item} på {list}
+sett {item} på lista {list}
 sett {item} på listen
-skriv {item} på {list}
+skriv {item} på lista {list}
 skriv {item} på listen
-legg til {item} på {list}
+legg til {item} på lista {list}
 legg til {item} på listen
 sett {item} på handlelisten
 skriv {item} på handlelisten
 vi trenger {item}
 vi er tomme for {item}
 husk å kjøpe {item}
-{item} på {list}
 {item} på handlelisten takk

@@ -1,11 +1,11 @@
-tøm {list}
+tøm lista {list}
 tøm listen
 tøm handlelisten
-rydd {list}
+rydd lista {list}
 rydd handlelisten
-slett alt på {list}
-fjern alt fra {list}
-begynn på nytt med {list}
-nullstill {list}
+slett alt på lista {list}
+fjern alt fra lista {list}
+begynn på nytt med lista {list}
+nullstill lista {list}
 slett alt på handlelisten
 fjern alt fra listen

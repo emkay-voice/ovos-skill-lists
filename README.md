@@ -8,8 +8,11 @@ The shopping list and any other list by voice, for OpenVoiceOS.
 - *"Clear the shopping list"*
 - *"What lists do I have?"*
 
-Without a list named, it is the shopping list (made the first time). A list
-that isn't there yet is made when you say yes.
+Without a list named, it is the shopping list (made the first time). Another
+list is named with the word for list – *"Put nails on the tools list"*,
+*"Sæt søm på listen værktøj"* – so the skill doesn't take every sentence with
+a preposition in it ("set the volume to high"). A list that isn't there yet is
+made when you say yes.
 
 ```
 pip install ovos-skill-lists

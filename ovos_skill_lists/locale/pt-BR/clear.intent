@@ -1,11 +1,11 @@
-esvazia a {list}
+esvazia a lista {list}
 esvazia a lista
 esvazia a lista de compras
-apaga a {list}
+apaga a lista {list}
 apaga a lista de compras
-apaga tudo da {list}
-tira tudo da {list}
-começa a {list} de novo
-limpa a {list}
+apaga tudo da lista {list}
+tira tudo da lista {list}
+começa a lista {list} de novo
+limpa a lista {list}
 apaga tudo da lista de compras
 tira tudo da lista

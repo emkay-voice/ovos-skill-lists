@@ -1,13 +1,12 @@
-sätt {item} på {list}
+sätt {item} på listan {list}
 sätt {item} på listan
-skriv {item} på {list}
+skriv {item} på listan {list}
 skriv {item} på listan
-lägg till {item} på {list}
+lägg till {item} på listan {list}
 lägg till {item} på listan
 sätt {item} på inköpslistan
 skriv {item} på inköpslistan
 vi behöver {item}
 vi har slut på {item}
 kom ihåg att köpa {item}
-{item} på {list}
 {item} på inköpslistan tack

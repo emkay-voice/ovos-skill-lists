@@ -1,13 +1,12 @@
-pon {item} en {list}
+pon {item} na lista {list}
 pon {item} na lista
-apunta {item} en {list}
+apunta {item} na lista {list}
 apunta {item} na lista
-engade {item} a {list}
+engade {item} á lista {list}
 engade {item} á lista
 pon {item} na lista da compra
 engade {item} á lista da compra
 precisamos {item}
 acabóusenos {item}
 lembra comprar {item}
-{item} en {list}
 {item} na lista da compra por favor

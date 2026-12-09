@@ -1,11 +1,11 @@
-tøm {list}
+tøm listen {list}
 tøm listen
 tøm indkøbslisten
-ryd {list}
+ryd listen {list}
 ryd indkøbslisten
-slet alt på {list}
-fjern alt fra {list}
-start forfra på {list}
-nulstil {list}
+slet alt på listen {list}
+fjern alt fra listen {list}
+start forfra på listen {list}
+nulstil listen {list}
 slet alt på indkøbslisten
 fjern alt fra listen

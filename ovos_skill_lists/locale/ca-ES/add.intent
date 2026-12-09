@@ -1,13 +1,12 @@
-posa {item} a {list}
+posa {item} a la llista {list}
 posa {item} a la llista
-apunta {item} a {list}
+apunta {item} a la llista {list}
 apunta {item} a la llista
-afegeix {item} a {list}
+afegeix {item} a la llista {list}
 afegeix {item} a la llista
 posa {item} a la llista de la compra
 afegeix {item} a la llista de la compra
 necessitem {item}
 se'ns ha acabat {item}
 recorda't de comprar {item}
-{item} a {list}
 {item} a la llista de la compra si us plau
