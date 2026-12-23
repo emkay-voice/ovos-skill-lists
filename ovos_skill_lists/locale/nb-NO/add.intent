@@ -10,3 +10,17 @@ vi trenger {item}
 vi er tomme for {item}
 husk å kjøpe {item}
 {item} på handlelisten takk
+sett {item} på ønskelisten til {who}
+sett {item} på gavelisten til {who}
+sett {item} på ønskelista til {who}
+sett {item} på gavelista til {who}
+skriv {item} på ønskelisten til {who}
+skriv {item} på gavelisten til {who}
+skriv {item} på ønskelista til {who}
+skriv {item} på gavelista til {who}
+sett {item} på {who} ønskeliste
+sett {item} på {who} gaveliste
+sett {item} på ønskelisten
+sett {item} på gavelisten
+sett {item} på ønskelista
+sett {item} på gavelista

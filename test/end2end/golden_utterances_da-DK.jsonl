@@ -3,3 +3,5 @@
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "tag mælk af indkøbslisten", "lang": "da-DK", "intent_label": "remove.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "tøm indkøbslisten", "lang": "da-DK", "intent_label": "clear.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "hvilke lister har jeg", "lang": "da-DK", "intent_label": "lists.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "opret en ønskeliste til mathias", "lang": "da-DK", "intent_label": "create.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "sæt lego på ønskelisten til mathias", "lang": "da-DK", "intent_label": "add.intent"}

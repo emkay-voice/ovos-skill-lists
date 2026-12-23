@@ -10,3 +10,11 @@ what's on the {list} list
 what's on my shopping list
 tell me what is on the {list} list
 read out the {list} list
+what is on the wish list for {who}
+what is on the gift list for {who}
+what is on {who} wish list
+what is on {who} gift list
+read the wish list for {who}
+read the gift list for {who}
+what is on the wish list
+what is on the gift list

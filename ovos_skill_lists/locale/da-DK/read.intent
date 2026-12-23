@@ -10,3 +10,11 @@ hvad er der på listen {list}
 hvad er der på min indkøbsliste
 fortæl mig hvad der står på listen {list}
 hvad skal vi have med hjem
+hvad står der på ønskelisten til {who}
+hvad står der på gavelisten til {who}
+hvad står der på {who} ønskeliste
+hvad står der på {who} gaveliste
+læs ønskelisten til {who} op
+læs gavelisten til {who} op
+hvad står der på ønskelisten
+hvad står der på gavelisten

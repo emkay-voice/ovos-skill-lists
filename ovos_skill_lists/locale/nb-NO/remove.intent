@@ -10,3 +10,13 @@ stryk {item} av listen
 vi har kjøpt {item}
 jeg har kjøpt {item}
 vi har fått {item}
+ta {item} av ønskelisten til {who}
+ta {item} av gavelisten til {who}
+ta {item} av ønskelista til {who}
+ta {item} av gavelista til {who}
+fjern {item} fra {who} ønskeliste
+fjern {item} fra {who} gaveliste
+ta {item} av ønskelisten
+ta {item} av gavelisten
+ta {item} av ønskelista
+ta {item} av gavelista

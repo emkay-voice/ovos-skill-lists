@@ -10,3 +10,9 @@ ratlla {item} de la llista
 hem comprat {item}
 he comprat {item}
 ja tenim {item}
+treu {item} de la llista de desitjos de {who}
+treu {item} de la llista de regals de {who}
+treu {item} de la llista de desitjos d'en {who}
+treu {item} de la llista de regals d'en {who}
+treu {item} de la llista de desitjos
+treu {item} de la llista de regals

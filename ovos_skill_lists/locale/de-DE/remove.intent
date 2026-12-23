@@ -10,3 +10,9 @@ streich {item} von der liste
 wir haben {item} gekauft
 ich habe {item} gekauft
 wir haben {item} besorgt
+nimm {item} von der wunschliste für {who}
+nimm {item} von der geschenkeliste für {who}
+streich {item} von {who} wunschliste
+streich {item} von {who} geschenkeliste
+nimm {item} von der wunschliste
+nimm {item} von der geschenkeliste

@@ -10,3 +10,11 @@ precisamos {item}
 acabóusenos {item}
 lembra comprar {item}
 {item} na lista da compra por favor
+pon {item} na lista de desexos de {who}
+pon {item} na lista de agasallos de {who}
+pon {item} na lista de desexos para {who}
+pon {item} na lista de agasallos para {who}
+apunta {item} na lista de desexos de {who}
+apunta {item} na lista de agasallos de {who}
+pon {item} na lista de desexos
+pon {item} na lista de agasallos

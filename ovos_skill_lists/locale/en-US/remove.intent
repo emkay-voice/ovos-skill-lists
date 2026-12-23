@@ -10,3 +10,9 @@ cross {item} off the list
 we bought {item}
 i bought {item}
 we have got {item}
+take {item} off the wish list for {who}
+take {item} off the gift list for {who}
+take {item} off {who} wish list
+take {item} off {who} gift list
+take {item} off the wish list
+take {item} off the gift list

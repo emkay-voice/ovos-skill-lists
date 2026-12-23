@@ -10,3 +10,15 @@ we hebben {item} nodig
 we zijn door de {item} heen
 vergeet niet {item} te kopen
 {item} op de boodschappenlijst graag
+zet {item} op de verlanglijst voor {who}
+zet {item} op de verlanglijstje voor {who}
+zet {item} op de cadeaulijst voor {who}
+zet {item} op de verlanglijst van {who}
+zet {item} op de verlanglijstje van {who}
+zet {item} op de cadeaulijst van {who}
+schrijf {item} op de verlanglijst van {who}
+schrijf {item} op de verlanglijstje van {who}
+schrijf {item} op de cadeaulijst van {who}
+zet {item} op de verlanglijst
+zet {item} op de verlanglijstje
+zet {item} op de cadeaulijst

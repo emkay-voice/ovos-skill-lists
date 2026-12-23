@@ -10,3 +10,9 @@ depenna {item} dalla lista
 abbiamo comprato {item}
 ho comprato {item}
 abbiamo preso {item}
+togli {item} dalla lista dei desideri di {who}
+togli {item} dalla lista dei regali di {who}
+togli {item} dalla lista dei desideri per {who}
+togli {item} dalla lista dei regali per {who}
+togli {item} dalla lista dei desideri
+togli {item} dalla lista dei regali

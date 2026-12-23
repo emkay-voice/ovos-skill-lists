@@ -10,3 +10,11 @@ il nous faut {item}
 on n'a plus de {item}
 pense à acheter {item}
 {item} sur la liste de courses s'il te plaît
+mets {item} sur la liste de souhaits de {who}
+mets {item} sur la liste de cadeaux de {who}
+mets {item} sur la liste de souhaits pour {who}
+mets {item} sur la liste de cadeaux pour {who}
+ajoute {item} à la liste de souhaits de {who}
+ajoute {item} à la liste de cadeaux de {who}
+mets {item} sur la liste de souhaits
+mets {item} sur la liste de cadeaux

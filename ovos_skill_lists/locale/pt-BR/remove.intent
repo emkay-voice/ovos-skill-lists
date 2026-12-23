@@ -10,3 +10,9 @@ risca {item} da lista
 a gente comprou {item}
 eu comprei {item}
 já pegamos {item}
+tira {item} da lista de desejos de {who}
+tira {item} da lista de presentes de {who}
+tira {item} da lista de desejos do {who}
+tira {item} da lista de presentes do {who}
+tira {item} da lista de desejos
+tira {item} da lista de presentes

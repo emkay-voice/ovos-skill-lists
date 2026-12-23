@@ -10,3 +10,11 @@ ci serve {item}
 abbiamo finito {item}
 ricordati di comprare {item}
 {item} nella lista della spesa per favore
+metti {item} nella lista dei desideri di {who}
+metti {item} nella lista dei regali di {who}
+metti {item} nella lista dei desideri per {who}
+metti {item} nella lista dei regali per {who}
+aggiungi {item} alla lista dei desideri di {who}
+aggiungi {item} alla lista dei regali di {who}
+metti {item} nella lista dei desideri
+metti {item} nella lista dei regali

@@ -10,3 +10,11 @@ vi mangler {item}
 vi er løbet tør for {item}
 husk at købe {item}
 {item} på indkøbslisten tak
+sæt {item} på ønskelisten til {who}
+sæt {item} på gavelisten til {who}
+skriv {item} på ønskelisten til {who}
+skriv {item} på gavelisten til {who}
+sæt {item} på {who} ønskeliste
+sæt {item} på {who} gaveliste
+sæt {item} på ønskelisten
+sæt {item} på gavelisten

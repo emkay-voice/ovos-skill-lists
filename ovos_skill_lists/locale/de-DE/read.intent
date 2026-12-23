@@ -10,3 +10,11 @@ was ist auf die liste {list}
 was ist auf meiner einkaufsliste
 sag mir was auf die liste {list} steht
 was fehlt uns
+was steht auf der wunschliste für {who}
+was steht auf der geschenkeliste für {who}
+was steht auf {who} wunschliste
+was steht auf {who} geschenkeliste
+lies die wunschliste für {who} vor
+lies die geschenkeliste für {who} vor
+was steht auf der wunschliste
+was steht auf der geschenkeliste

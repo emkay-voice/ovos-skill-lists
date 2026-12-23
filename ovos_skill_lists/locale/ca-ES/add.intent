@@ -10,3 +10,11 @@ necessitem {item}
 se'ns ha acabat {item}
 recorda't de comprar {item}
 {item} a la llista de la compra si us plau
+posa {item} a la llista de desitjos de {who}
+posa {item} a la llista de regals de {who}
+posa {item} a la llista de desitjos d'en {who}
+posa {item} a la llista de regals d'en {who}
+apunta {item} a la llista de desitjos de {who}
+apunta {item} a la llista de regals de {who}
+posa {item} a la llista de desitjos
+posa {item} a la llista de regals

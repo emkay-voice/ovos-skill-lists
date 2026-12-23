@@ -10,3 +10,9 @@ stryg {item} af listen
 vi har købt {item}
 jeg har købt {item}
 vi har fået {item}
+tag {item} af ønskelisten til {who}
+tag {item} af gavelisten til {who}
+fjern {item} fra {who} ønskeliste
+fjern {item} fra {who} gaveliste
+tag {item} af ønskelisten
+tag {item} af gavelisten

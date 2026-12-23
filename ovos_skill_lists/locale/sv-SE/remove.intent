@@ -10,3 +10,9 @@ bocka av {item} på listan
 vi har köpt {item}
 jag har köpt {item}
 vi har fått {item}
+ta bort {item} från önskelistan till {who}
+ta bort {item} från presentlistan till {who}
+ta bort {item} från {who} önskelista
+ta bort {item} från {who} presentlista
+ta bort {item} från önskelistan
+ta bort {item} från presentlistan
