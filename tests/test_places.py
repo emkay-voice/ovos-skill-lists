@@ -126,7 +126,7 @@ def home(tmp_path, monkeypatch):
 
 def test_a_wish_list_is_asked_where(home):
     dialogs, said = home.say("create", "opret en ønskeliste til mathias", "i home assistant", who="mathias")
-    assert home.asked == [("where_new", {"places": "her hos mig eller i Home Assistant"})]
+    assert home.asked == [("where_new", {"places": "her hos mig eller i Home Assistant", "list": "Ønskeliste til Mathias"})]
     assert dialogs == ["made"] and "Ønskeliste til Mathias i Home Assistant" in said
     # the place said: nothing to ask, and it isn't part of the name
     dialogs, _ = home.say("create", "opret en gaveliste til mathias her hos mig", who="mathias her hos mig")
@@ -196,7 +196,7 @@ def test_answering_with_somebody_away(home):
     home.manager.sources["house"] = house
     home.ha.down = True
     dialogs, _ = home.say("create", "opret en ønskeliste til sofie", "i home assistant", who="sofie")
-    assert home.asked == [("where_new", {"places": "her hos mig eller i huset"})]
+    assert home.asked == [("where_new", {"places": "her hos mig eller i huset", "list": "Ønskeliste til Sofie"})]
     assert dialogs == ["away"] and home.manager.lists() == []
 
 
