@@ -26,6 +26,8 @@ def test_an_answer_picks_one():
     assert pick("home assistant tak", options) == 2
     assert pick("hos mig", options) == 0
     assert pick("det ved jeg ikke", options) is None
+    assert pick("i home assistant", options[:2]) is None       # not "i huset", for the sake of an "i"
+    assert pick("dans home assistant", ["ici avec moi", "dans la maison"], ["dans"]) is None
     assert pick("sofies", ["Ønskeliste til Mathias", "Ønskeliste til Sofie"]) == 1
     assert pick("ønskelisten", ["Ønskeliste til Mathias", "Ønskeliste til Sofie"]) is None
 
@@ -185,6 +187,17 @@ def test_somebody_away_is_said_and_no_list_made(home):
     dialogs, said = home.say("add", "sæt smør på indkøbslisten", item="smør")
     assert dialogs == ["away"] and "Home Assistant" in said and home.manager.lists() == []
     assert home.say("create", "opret en ønskeliste i home assistant")[0] == ["away"]
+
+
+def test_answering_with_somebody_away(home):
+    from ovos_phal_plugin_calendar.my import MySource
+    house = MySource({}, {}, home.manager.sources["my"].state_dir / "house", None)
+    house.name, house.display_name, house.list_places = "house", "The house", lambda: [{"id": "", "title": "The house", "kind": "house"}]
+    home.manager.sources["house"] = house
+    home.ha.down = True
+    dialogs, _ = home.say("create", "opret en ønskeliste til sofie", "i home assistant", who="sofie")
+    assert home.asked == [("where_new", {"places": "her hos mig eller i huset"})]
+    assert dialogs == ["away"] and home.manager.lists() == []
 
 
 def test_nothing_answered_makes_nothing(home):

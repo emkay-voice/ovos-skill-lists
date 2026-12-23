@@ -94,14 +94,23 @@ class ListsSkill(OVOSSkill):
         words = self._words(kind) if kind in ("here", "house") else []
         return words[0] if words else in_place(title, self._words("in"))[0]
 
-    def _choose(self, dialog: str, field: str, options: list[tuple[str, str]]) -> Optional[int]:
-        """Ask which of the options (as said, more words for it); None when it wasn't answered."""
+    def _named(self, names: list[str], text: str) -> list[str]:
+        """Those of the services that are named in the text."""
+        return [n for n in names if find_phrase(text, [n, n.replace(" ", "")])]
+
+    def _choose(self, dialog: str, field: str, options: list[tuple[str, str]], away: list[str] = ()) -> Optional[int]:
+        """Ask which of the options (as said, more words for it); None when it wasn't answered,
+        or the answer is a service that can't be reached now."""
         said = join([o[0] for o in options], self._or())
         for _ in range(2):
             reply = self.get_response(dialog, {field: said}, num_retries=0)
             if not reply:
                 break
-            found = pick(reply, [" ".join(o) for o in options])
+            gone = self._named(away, reply)
+            if gone:
+                self.speak_dialog("away", {"who": join(gone, self._and())})
+                return None
+            found = pick(reply, [" ".join(o) for o in options], self._words("in"))
             if found is not None:
                 return found
         self.speak_dialog("not_made")
@@ -120,13 +129,13 @@ class ListsSkill(OVOSSkill):
         found = self._choose("which_list", "lists", [(label, "") for label in self._labels(lists)])
         return None if found is None else lists[found]
 
-    def _place(self, places: list[dict]) -> Optional[dict]:
+    def _place(self, places: list[dict], away: list[str] = ()) -> Optional[dict]:
         """Where a new list goes; only asked when there is more than one place."""
         if len(places) == 1:
             return places[0]
         found = self._choose("where_new", "places", [
             (self._where(p["kind"], p["title"]), " ".join(self._words(p["kind"])) if p["kind"] in ("here", "house") else "")
-            for p in places])
+            for p in places], away)
         return None if found is None else places[found]
 
     def _place_said(self, text: str, places: list[dict]) -> tuple[Optional[dict], str]:
@@ -201,7 +210,8 @@ class ListsSkill(OVOSSkill):
         if there is None:
             return
         text = message.data.get("utterance") or ""
-        gone = [a for a in there.get("away") or [] if find_phrase(text, [a, a.replace(" ", "")])]
+        away = there.get("away") or []
+        gone = self._named(away, text)
         if gone:
             return self.speak_dialog("away", {"who": join(gone, self._and())})
         places = there.get("places") or OWN_PLACE
@@ -229,7 +239,7 @@ class ListsSkill(OVOSSkill):
                 return self.speak_dialog("already" if answer == "yes" else "not_made",
                                          {"list": self._title(li), "where": where})
             places = others
-        place = place or self._place(places)
+        place = place or self._place(places, away)
         li = self._make(message, title, place) if place else None
         if li:
             self.speak_dialog("made", {"list": self._title(li), "where": self._where(place["kind"], place["title"])})

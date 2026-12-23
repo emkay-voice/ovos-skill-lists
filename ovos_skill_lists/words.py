@@ -58,10 +58,14 @@ def _alike(a: str, b: str) -> bool:
     return a == b or (len(short) >= 4 and long.startswith(short) and len(long) - len(short) <= 2)
 
 
-def pick(reply: str, options: list[str]) -> Optional[int]:
-    """Which option an answer means, by the words only that option has; None when it can't be told."""
-    said = _tokens(reply)
-    words = [set(_tokens(o)) for o in options]
+def pick(reply: str, options: list[str], small: list[str] = ()) -> Optional[int]:
+    """Which option an answer means, by the words only that option has; None when it can't be told.
+
+    Small words ("in", "på", and those given) tell nothing: "i home assistant" isn't "i huset"."""
+    skip = {t for w in small for t in _tokens(w)}
+    told = lambda text: {t for t in _tokens(text) if len(t) > 2 and t not in skip}
+    said = told(reply)
+    words = [told(o) for o in options]
     scores = []
     for i, mine in enumerate(words):
         others = set().union(*(w for j, w in enumerate(words) if j != i))
