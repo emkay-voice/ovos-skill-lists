@@ -18,7 +18,10 @@ import ovos_skill_lists as pkg  # noqa: E402
 from ovos_skill_lists.words import join, list_name, split_items  # noqa: E402
 
 SKILL_ID = "ovos-skill-lists.emkay-voice"
-LANGS = sorted(p.name for p in (PACKAGE / "locale").iterdir() if p.is_dir())
+#: Emkay's languages (emkay-voice/design's languages.json) have every text. Other
+#: languages come one file at a time from OVOS Localize, so they may be partial.
+LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL",
+         "pt-BR", "pt-PT", "sv-SE"]
 
 
 # ---- words ---------------------------------------------------------------------------
@@ -55,7 +58,6 @@ def test_read_aloud():
 
 def test_every_language_has_the_same_files():
     first = sorted(f.name for f in (PACKAGE / "locale" / LANGS[0]).iterdir())
-    assert len(LANGS) == 14  # the 12 OVOS languages, plus Swedish and Norwegian Bokmål
     for lang in LANGS[1:]:
         assert sorted(f.name for f in (PACKAGE / "locale" / lang).iterdir()) == first, lang
 
