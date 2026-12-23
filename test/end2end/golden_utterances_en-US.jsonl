@@ -3,3 +3,5 @@
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "take milk off the shopping list", "lang": "en-US", "intent_label": "remove.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "clear the shopping list", "lang": "en-US", "intent_label": "clear.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "what lists do i have", "lang": "en-US", "intent_label": "lists.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "make a wish list for mathias", "lang": "en-US", "intent_label": "create.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "put lego on the wish list for mathias", "lang": "en-US", "intent_label": "add.intent"}

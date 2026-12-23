@@ -10,3 +10,9 @@ risca {item} da lista
 mercamos {item}
 merquei {item}
 xa temos {item}
+quita {item} da lista de desexos de {who}
+quita {item} da lista de agasallos de {who}
+quita {item} da lista de desexos para {who}
+quita {item} da lista de agasallos para {who}
+quita {item} da lista de desexos
+quita {item} da lista de agasallos

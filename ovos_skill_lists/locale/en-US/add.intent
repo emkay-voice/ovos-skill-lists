@@ -10,3 +10,11 @@ we need {item}
 we are out of {item}
 remember to buy {item}
 {item} on the shopping list please
+put {item} on the wish list for {who}
+put {item} on the gift list for {who}
+add {item} to the wish list for {who}
+add {item} to the gift list for {who}
+put {item} on {who} wish list
+put {item} on {who} gift list
+put {item} on the wish list
+put {item} on the gift list

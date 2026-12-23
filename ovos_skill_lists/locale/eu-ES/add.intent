@@ -11,3 +11,9 @@ gehitu {item} erosketa zerrendara
 gogoratu {item} erosteaz
 {item} {list} zerrendan
 {item} erosketa zerrendan mesedez
+jarri {item} {who} desio zerrendan
+jarri {item} {who} opari zerrendan
+idatzi {item} {who} desio zerrendan
+idatzi {item} {who} opari zerrendan
+jarri {item} desio zerrendan
+jarri {item} opari zerrendan

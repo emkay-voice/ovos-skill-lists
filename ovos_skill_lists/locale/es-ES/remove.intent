@@ -10,3 +10,9 @@ tacha {item} de la lista
 hemos comprado {item}
 he comprado {item}
 ya tenemos {item}
+quita {item} de la lista de deseos de {who}
+quita {item} de la lista de regalos de {who}
+quita {item} de la lista de deseos para {who}
+quita {item} de la lista de regalos para {who}
+quita {item} de la lista de deseos
+quita {item} de la lista de regalos

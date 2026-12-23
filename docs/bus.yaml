@@ -3,7 +3,9 @@
 
 emits:
   ovos.lists.add:
-    when: adds a list, as said
+    when: adds a list, in the place that was said or chosen
+  ovos.lists.default.set:
+    when: the shopping list was chosen, the one time it is asked about
   ovos.lists.get:
     when: asks which lists there are
   ovos.lists.item.add:
@@ -15,6 +17,8 @@ emits:
 listens:
   ovos.lists.add.response:
     does: the answer to ovos.lists.add, which it asked
+  ovos.lists.default.set.response:
+    does: the answer to ovos.lists.default.set, which it asked
   ovos.lists.get.response:
     does: the answer to ovos.lists.get, which it asked
   ovos.lists.item.add.response:

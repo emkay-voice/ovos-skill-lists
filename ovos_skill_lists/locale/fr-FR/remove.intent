@@ -10,3 +10,9 @@ raye {item} de la liste
 on a acheté {item}
 j'ai acheté {item}
 on a pris {item}
+enlève {item} de la liste de souhaits de {who}
+enlève {item} de la liste de cadeaux de {who}
+enlève {item} de la liste de souhaits pour {who}
+enlève {item} de la liste de cadeaux pour {who}
+enlève {item} de la liste de souhaits
+enlève {item} de la liste de cadeaux

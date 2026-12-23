@@ -10,3 +10,12 @@ streep {item} door
 we hebben {item} gekocht
 ik heb {item} gekocht
 we hebben {item} gehaald
+haal {item} van de verlanglijst van {who}
+haal {item} van de verlanglijstje van {who}
+haal {item} van de cadeaulijst van {who}
+haal {item} van de verlanglijst voor {who}
+haal {item} van de verlanglijstje voor {who}
+haal {item} van de cadeaulijst voor {who}
+haal {item} van de verlanglijst
+haal {item} van de verlanglijstje
+haal {item} van de cadeaulijst

@@ -10,3 +10,11 @@ vi behöver {item}
 vi har slut på {item}
 kom ihåg att köpa {item}
 {item} på inköpslistan tack
+sätt {item} på önskelistan till {who}
+sätt {item} på presentlistan till {who}
+skriv {item} på önskelistan till {who}
+skriv {item} på presentlistan till {who}
+sätt {item} på {who} önskelista
+sätt {item} på {who} presentlista
+sätt {item} på önskelistan
+sätt {item} på presentlistan

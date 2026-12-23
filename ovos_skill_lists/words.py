@@ -2,6 +2,8 @@
 from __future__ import annotations
 
 import re
+from os.path import commonprefix
+from typing import Optional
 
 
 def split_items(text: str, ands: list[str]) -> list[str]:
@@ -44,3 +46,54 @@ def join(items: list[str], word_and: str) -> str:
     if len(items) < 2:
         return "".join(items)
     return ", ".join(items[:-1]) + f" {word_and} " + items[-1]
+
+
+def _tokens(text: str) -> list[str]:
+    return [t for t in re.split(r"[^\w]+", (text or "").casefold()) if t]
+
+
+def _alike(a: str, b: str) -> bool:
+    """The same word, give or take an ending: "sofie" and "sofies"."""
+    short, long = sorted((a, b), key=len)
+    return a == b or (len(short) >= 4 and long.startswith(short) and len(long) - len(short) <= 2)
+
+
+def pick(reply: str, options: list[str]) -> Optional[int]:
+    """Which option an answer means, by the words only that option has; None when it can't be told."""
+    said = _tokens(reply)
+    words = [set(_tokens(o)) for o in options]
+    scores = []
+    for i, mine in enumerate(words):
+        others = set().union(*(w for j, w in enumerate(words) if j != i))
+        scores.append(sum(any(_alike(s, w) for w in mine - others) for s in said))
+    best = max(scores, default=0)
+    return scores.index(best) if best and scores.count(best) == 1 else None
+
+
+def find_phrase(text: str, phrases: list[str]) -> Optional[tuple[int, int]]:
+    """Where one of the phrases is in the text, as whole words, the longest first."""
+    for p in _longest_first(phrases):
+        found = re.search(r"(?<!\w)" + r"\s+".join(map(re.escape, p.split())) + r"(?!\w)", text, re.IGNORECASE)
+        if found:
+            return found.span()
+    return None
+
+
+def without(text: str, span: tuple[int, int]) -> str:
+    return " ".join((text[:span[0]] + " " + text[span[1]:]).split())
+
+
+def kind_of_list(said: str, kinds: list[str]) -> str:
+    """The kind of list as it is written in a title: "ønskelisten" -> "ønskeliste"."""
+    same = lambda k: len(commonprefix([said.casefold(), k.casefold()]))
+    return max(kinds, key=same)
+
+
+def in_place(title: str, words: list[str]) -> list[str]:
+    """A service's name with "in", in every way it is said: "in Home Assistant", and where
+    the language puts it behind ("-en"), "Home Assistant-en"."""
+    return [n for w in words for n in ((title + w, title + w[1:]) if w.startswith("-") else (f"{w} {title}",))] + [title]
+
+
+def capital(text: str) -> str:
+    return text[:1].upper() + text[1:]

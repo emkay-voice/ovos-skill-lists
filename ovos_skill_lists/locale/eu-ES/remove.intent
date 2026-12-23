@@ -10,3 +10,7 @@ marratu {item} zerrendan
 {item} erosi dugu
 {item} erosi dut
 {item} badugu jada
+kendu {item} {who} desio zerrendatik
+kendu {item} {who} opari zerrendatik
+kendu {item} desio zerrendatik
+kendu {item} opari zerrendatik

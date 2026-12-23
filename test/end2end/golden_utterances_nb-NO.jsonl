@@ -3,3 +3,5 @@
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "ta melk av handlelisten", "lang": "nb-NO", "intent_label": "remove.intent", "machine_generated": true, "needs_manual": true}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "tøm handlelisten", "lang": "nb-NO", "intent_label": "clear.intent", "machine_generated": true, "needs_manual": true}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "hvilke lister har jeg", "lang": "nb-NO", "intent_label": "lists.intent", "machine_generated": true, "needs_manual": true}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "lag en ønskeliste til mathias", "lang": "nb-NO", "intent_label": "create.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "sett lego på ønskelisten til mathias", "lang": "nb-NO", "intent_label": "add.intent"}

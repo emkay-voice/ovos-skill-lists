@@ -10,3 +10,11 @@ precisamos de {item}
 acabou-se o {item}
 lembra-te de comprar {item}
 {item} na lista de compras por favor
+põe {item} na lista de desejos de {who}
+põe {item} na lista de presentes de {who}
+põe {item} na lista de desejos do {who}
+põe {item} na lista de presentes do {who}
+põe {item} na lista de desejos da {who}
+põe {item} na lista de presentes da {who}
+põe {item} na lista de desejos
+põe {item} na lista de presentes

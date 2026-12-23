@@ -3,3 +3,5 @@
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "haal melk van de boodschappenlijst", "lang": "nl-NL", "intent_label": "remove.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "maak de boodschappenlijst leeg", "lang": "nl-NL", "intent_label": "clear.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "welke lijsten heb ik", "lang": "nl-NL", "intent_label": "lists.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "maak een verlanglijst voor mathias", "lang": "nl-NL", "intent_label": "create.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "zet lego op de verlanglijst van mathias", "lang": "nl-NL", "intent_label": "add.intent"}

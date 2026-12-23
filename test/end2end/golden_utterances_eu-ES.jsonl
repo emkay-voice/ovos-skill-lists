@@ -3,3 +3,5 @@
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "kendu esnea erosketa zerrendatik", "lang": "eu-ES", "intent_label": "remove.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "hustu erosketa zerrenda", "lang": "eu-ES", "intent_label": "clear.intent"}
 {"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "zer zerrenda ditut", "lang": "eu-ES", "intent_label": "lists.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "sortu mathiasen desio zerrenda bat", "lang": "eu-ES", "intent_label": "create.intent"}
+{"skill_id": "ovos-skill-lists.emkay-voice", "utterance": "jarri lego mathiasen desio zerrendan", "lang": "eu-ES", "intent_label": "add.intent"}

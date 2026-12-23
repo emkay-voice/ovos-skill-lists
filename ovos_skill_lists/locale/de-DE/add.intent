@@ -10,3 +10,11 @@ wir brauchen {item}
 wir haben kein {item} mehr
 denk dran {item} zu kaufen
 {item} auf die einkaufsliste bitte
+setz {item} auf die wunschliste für {who}
+setz {item} auf die geschenkeliste für {who}
+schreib {item} auf die wunschliste für {who}
+schreib {item} auf die geschenkeliste für {who}
+setz {item} auf {who} wunschliste
+setz {item} auf {who} geschenkeliste
+setz {item} auf die wunschliste
+setz {item} auf die geschenkeliste

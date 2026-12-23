@@ -10,3 +10,9 @@ o que há na lista {list}
 o que está na minha lista de compras
 diz-me o que está na lista {list}
 o que falta em casa
+o que está na lista de desejos de {who}
+o que está na lista de presentes de {who}
+o que está na lista de desejos do {who}
+o que está na lista de presentes do {who}
+o que está na lista de desejos
+o que está na lista de presentes
